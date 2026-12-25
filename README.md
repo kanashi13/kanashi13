@@ -91,8 +91,13 @@ class Saman:
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 
 </div>
 
 ---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E93,50:7B2FF7,100:00E5FF&height=120&section=footer" />
+
+</div>
