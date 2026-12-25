@@ -60,32 +60,34 @@ class Saman:
 
 <div align="center">
 
+
+
 ## 📊 GitHub Stats
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=kanashi13&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" />
-<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=kanashi13&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
+<div align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=kanashi13&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kanashi13&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
+</div>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=kanashi13&theme=radical&hide_border=true" />
+<div align="center">
+  <img width="75%" src="https://streak-stats.demolab.com/?user=kanashi13&theme=radical&hide_border=true" />
+</div>
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kanashi13&theme=radical&hide_border=true&area=true" />
-
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kanashi13&theme=radical&hide_border=true&area=true" />
 </div>
 
 ---
-
-<div align="center">
 
 ## 🏆 GitHub Trophies
 
-<img src="https://github-profile-trophy.vercel.app/?username=kanashi13&theme=radical&no-frame=true&no-bg=false&margin-w=10&row=1&column=7" />
-
+<div align="center">
+  <img src="https://github-profile-svg.vercel.app/api/profile?username=kanashi13&theme=radical&no-frame=true&no-bg=false&margin-w=10&row=1&column=7" />
 </div>
-
----
 
 <div align="center">
 
