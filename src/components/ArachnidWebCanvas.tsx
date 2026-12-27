@@ -286,12 +286,13 @@ export function ArachnidWebCanvas() {
             ctx.fillStyle = `rgba(220, 38, 38, ${(dA * 0.28).toFixed(2)})`;
             ctx.fill();
 
-            ctx.beginPath();
-            ctx.arc(a.x, a.y, r, 0, Math.PI * 2);
-            ctx.fillStyle = dA > 0.55 ? '#F87171' : '#DC2626';
-            ctx.globalAlpha = 0.45 + dA * 0.55;
-            ctx.fill();
-            ctx.globalAlpha = 1;
+           return () => {
+      cancelAnimationFrame(rafId);
+      if (resizeRafId) {
+        cancelAnimationFrame(resizeRafId);
+      }
+      ro.disconnect();
+    };
           },
         });
 
