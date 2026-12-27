@@ -7,7 +7,7 @@
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/kanashi13?tab=repositories"><strong>Repositories</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="mailto:samanbulgarians@gmail.com"><strong>Contact</strong></a>
+ 
 </p>
 
 <p align="center">
