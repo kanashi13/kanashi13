@@ -1,0 +1,6 @@
+{
+  "name": "kanashi13 — Saman",
+  "description": "Live portfolio of Saman (kanashi13) — bioinformatics, Rust systems, single-cell genomics, and computational research synced directly with GitHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

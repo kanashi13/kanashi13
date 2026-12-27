@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="crimsonSilk" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0" />
+      <stop offset="50%" stop-color="#DC2626" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#DC2626" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <path fill="none" stroke="url(#crimsonSilk)" stroke-width="1.5">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M 0 22 Q 150 4 300 22 T 600 22 T 900 22 T 1200 22;
+              M 0 22 Q 150 40 300 22 T 600 22 T 900 22 T 1200 22;
+              M 0 22 Q 150 4 300 22 T 600 22 T 900 22 T 1200 22" />
+  </path>
+  <path fill="none" stroke="#EAE8E3" stroke-opacity="0.22" stroke-width="1">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M 0 22 Q 150 40 300 22 T 600 22 T 900 22 T 1200 22;
+              M 0 22 Q 150 4 300 22 T 600 22 T 900 22 T 1200 22;
+              M 0 22 Q 150 40 300 22 T 600 22 T 900 22 T 1200 22" />
+  </path>
+  <circle cx="600" cy="22" r="3" fill="#EF4444" />
+</svg>

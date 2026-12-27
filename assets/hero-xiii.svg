@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="kanashi13 — Saman">
+  <defs>
+    <radialGradient id="crimsonCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#7F1D1D" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#050507" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="scarletRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC2626" />
+      <stop offset="65%" stop-color="#EF4444" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="frame">
+      <rect x="0.5" y="0.5" width="1199" height="379" rx="18" />
+    </clipPath>
+    <style>
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes pulseRule {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      .a1 { animation: rise 0.7s ease-out both; }
+      .a2 { animation: rise 0.8s 0.1s ease-out both; }
+      .a3 { animation: rise 0.85s 0.2s ease-out both; }
+      .rule { animation: pulseRule 3.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="#050507" />
+    <circle cx="940" cy="190" r="240" fill="url(#crimsonCore)" />
+
+    <g stroke="#EAE8E3" stroke-opacity="0.08" stroke-width="0.8" fill="none">
+      <line x1="940" y1="190" x2="940" y2="-40" />
+      <line x1="940" y1="190" x2="1060" y2="-20" />
+      <line x1="940" y1="190" x2="1170" y2="55" />
+      <line x1="940" y1="190" x2="1220" y2="170" />
+      <line x1="940" y1="190" x2="1200" y2="295" />
+      <line x1="940" y1="190" x2="1095" y2="395" />
+      <line x1="940" y1="190" x2="965" y2="420" />
+      <line x1="940" y1="190" x2="825" y2="405" />
+      <line x1="940" y1="190" x2="725" y2="315" />
+      <line x1="940" y1="190" x2="695" y2="195" />
+      <line x1="940" y1="190" x2="735" y2="75" />
+      <line x1="940" y1="190" x2="825" y2="-15" />
+      <circle cx="940" cy="190" r="78" stroke="#DC2626" stroke-opacity="0.22" />
+      <circle cx="940" cy="190" r="136" stroke="#EAE8E3" stroke-opacity="0.07" />
+      <circle cx="940" cy="190" r="196" stroke="#EAE8E3" stroke-opacity="0.05" />
+    </g>
+
+    <g>
+      <line x1="875" y1="54" x2="1005" y2="54" stroke="#EAE8E3" stroke-opacity="0.2" stroke-width="1">
+        <animate attributeName="x1" values="940;1002;940;878;940" dur="4.2s" begin="0s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="940;878;940;1002;940" dur="4.2s" begin="0s" repeatCount="indefinite" />
+      </line>
+      <circle cy="54" r="3.8" fill="#DC2626">
+        <animate attributeName="cx" values="940;1002;940;878;940" dur="4.2s" begin="0s" repeatCount="indefinite" />
+      </circle>
+      <circle cy="54" r="3" fill="#EAE8E3">
+        <animate attributeName="cx" values="940;878;940;1002;940" dur="4.2s" begin="0s" repeatCount="indefinite" />
+      </circle>
+
+      <line x1="875" y1="76" x2="1005" y2="76" stroke="#EAE8E3" stroke-opacity="0.2" stroke-width="1">
+        <animate attributeName="x1" values="940;1002;940;878;940" dur="4.2s" begin="-0.32s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="940;878;940;1002;940" dur="4.2s" begin="-0.32s" repeatCount="indefinite" />
+      </line>
+      <circle cy="76" r="3.8" fill="#DC2626">
+        <animate attributeName="cx" values="940;1002;940;878;940" dur="4.2s" begin="-0.32s" repeatCount="indefinite" />
+      </circle>
+      <circle cy="76" r="3" fill="#EAE8E3">
+        <animate attributeName="cx" values="940;878;940;1002;940" dur="4.2s" begin="-0.32s" repeatCount="indefinite" />
+      </circle>
+
+      <line x1="875" y1="98" x2="1005" y2="98" stroke="#EAE8E3" stroke-opacity="0.2" stroke-width="1">
+        <animate attributeName="x1" values="940;1002;940;878;940" dur="4.2s" begin="-0.64s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="940;878;940;1002;940" dur="4.2s" begin="-0.64s" repeatCount="indefinite" />
+      </line>
+      <circle cy="98" r="3.8" fill="#DC2626">
+        <animate attributeName="cx" values="940;1002;940;878;940" dur="4.2s" begin="-0.64s" repeatCount="indefinite" />
+      </circle>
+      <circle cy="98" r="3" fill="#EAE8E3">
+        <animate attributeName="cx" values="940;878;940;1002;940" dur="4.2s" begin="-0.64s" repeatCount="indefinite" />
+      </circle>
+
+      <line x1="875" y1="120" x2="1005" y2="120" stroke="#EAE8E3" stroke-opacity="0.2" stroke-width="1">
+        <animate attributeName="x1" values="940;1002;940;878;940" dur="4.2s" begin="-0.96s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="940;878;940;1002;940" dur="4.2s" begin="-0.96s" repeatCount="indefinite" />
+      </line>
+      <circle cy="120" r="3.8" fill="#DC2626">
+        <animate attributeName="cx" values="940;1002;940;878;940" dur="4.2s" begin="-0.96s" repeatCount="indefinite" />
+      </circle>
+      <circle cy="120" r="3" fill="#EAE8E3">
+        <animate attributeName="cx" values="940;878;940;1002;940" dur="4.2s" begin="-0.96s" repeatCount="indefinite" />
+      </circle>
+
+      <line x1="875" y1="142" x2="1005" y2="142" stroke="#EAE8E3" stroke-opacity="0.2" stroke-width="1">
+        <animate attributeName="x1" values="940;1002;940;878;940" dur="4.2s" begin="-1.28s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="940;878;940;1002;940" dur="4.2s" begin="-1.28s" repeatCount="indefinite" />
+      </line>
+      <circle cy="142" r="3.8" fill="#DC2626">
+        <animate attributeName="cx" values="940;1002;940;878;940" dur="4.2s" begin="-1.28s" repeatCount="indefinite" />
+      </circle>
+      <circle cy="142" r="3" fill="#EAE8E3">
+        <animate attributeName="cx" values="940;878;940;1002;940" dur="4.2s" begin="-1.28s" repeatCount="indefinite" />
+      </circle>
+
+      <line x1="875" y1="164" x2="1005" y2="164" stroke="#EAE8E3" stroke-opacity="0.2" stroke-width="1">
+        <animate attributeName="x1" values="940;1002;940;878;940" dur="4.2s" begin="-1.6s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="940;878;940;1002;940" dur="4.2s" begin="-1.6s" repeatCount="indefinite" />
+      </line>
+      <circle cy="164" r="3.8" fill="#DC2626">
+        <animate attributeName="cx" values="940;1002;940;878;940" dur="4.2s" begin="-1.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cy="164" r="3" fill="#EAE8E3">
+        <animate attributeName="cx" values="940;878;940;1002;940" dur="4.2s" begin="-1.6s" repeatCount="indefinite" />
+      </circle>
+
+      <circle cx="940" cy="190" r="16" fill="none" stroke="#EF4444" stroke-width="1.3" stroke-opacity="0.85" />
+      <text x="940" y="194" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#FCA5A5">XIII</text>
+
+      <line x1="875" y1="216" x2="1005" y2="216" stroke="#EAE8E3" stroke-opacity="0.2" stroke-width="1">
+        <animate attributeName="x1" values="940;1002;940;878;940" dur="4.2s" begin="-2.24s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="940;878;940;1002;940" dur="4.2s" begin="-2.24s" repeatCount="indefinite" />
+      </line>
+      <circle cy="216" r="3.8" fill="#DC2626">
+        <animate attributeName="cx" values="940;1002;940;878;940" dur="4.2s" begin="-2.24s" repeatCount="indefinite" />
+      </circle>
+      <circle cy="216" r="3" fill="#EAE8E3">
+        <animate attributeName="cx" values="940;878;940;1002;940" dur="4.2s" begin="-2.24s" repeatCount="indefinite" />
+      </circle>
+
+      <line x1="875" y1="238" x2="1005" y2="238" stroke="#EAE8E3" stroke-opacity="0.2" stroke-width="1">
+        <animate attributeName="x1" values="940;1002;940;878;940" dur="4.2s" begin="-2.56s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="940;878;940;1002;940" dur="4.2s" begin="-2.56s" repeatCount="indefinite" />
+      </line>
+      <circle cy="238" r="3.8" fill="#DC2626">
+        <animate attributeName="cx" values="940;1002;940;878;940" dur="4.2s" begin="-2.56s" repeatCount="indefinite" />
+      </circle>
+      <circle cy="238" r="3" fill="#EAE8E3">
+        <animate attributeName="cx" values="940;878;940;1002;940" dur="4.2s" begin="-2.56s" repeatCount="indefinite" />
+      </circle>
+
+      <line x1="875" y1="260" x2="1005" y2="260" stroke="#EAE8E3" stroke-opacity="0.2" stroke-width="1">
+        <animate attributeName="x1" values="940;1002;940;878;940" dur="4.2s" begin="-2.88s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="940;878;940;1002;940" dur="4.2s" begin="-2.88s" repeatCount="indefinite" />
+      </line>
+      <circle cy="260" r="3.8" fill="#DC2626">
+        <animate attributeName="cx" values="940;1002;940;878;940" dur="4.2s" begin="-2.88s" repeatCount="indefinite" />
+      </circle>
+      <circle cy="260" r="3" fill="#EAE8E3">
+        <animate attributeName="cx" values="940;878;940;1002;940" dur="4.2s" begin="-2.88s" repeatCount="indefinite" />
+      </circle>
+
+      <line x1="875" y1="282" x2="1005" y2="282" stroke="#EAE8E3" stroke-opacity="0.2" stroke-width="1">
+        <animate attributeName="x1" values="940;1002;940;878;940" dur="4.2s" begin="-3.2s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="940;878;940;1002;940" dur="4.2s" begin="-3.2s" repeatCount="indefinite" />
+      </line>
+      <circle cy="282" r="3.8" fill="#DC2626">
+        <animate attributeName="cx" values="940;1002;940;878;940" dur="4.2s" begin="-3.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cy="282" r="3" fill="#EAE8E3">
+        <animate attributeName="cx" values="940;878;940;1002;940" dur="4.2s" begin="-3.2s" repeatCount="indefinite" />
+      </circle>
+
+      <line x1="875" y1="304" x2="1005" y2="304" stroke="#EAE8E3" stroke-opacity="0.2" stroke-width="1">
+        <animate attributeName="x1" values="940;1002;940;878;940" dur="4.2s" begin="-3.52s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="940;878;940;1002;940" dur="4.2s" begin="-3.52s" repeatCount="indefinite" />
+      </line>
+      <circle cy="304" r="3.8" fill="#DC2626">
+        <animate attributeName="cx" values="940;1002;940;878;940" dur="4.2s" begin="-3.52s" repeatCount="indefinite" />
+      </circle>
+      <circle cy="304" r="3" fill="#EAE8E3">
+        <animate attributeName="cx" values="940;878;940;1002;940" dur="4.2s" begin="-3.52s" repeatCount="indefinite" />
+      </circle>
+
+      <line x1="875" y1="326" x2="1005" y2="326" stroke="#EAE8E3" stroke-opacity="0.2" stroke-width="1">
+        <animate attributeName="x1" values="940;1002;940;878;940" dur="4.2s" begin="-3.84s" repeatCount="indefinite" />
+        <animate attributeName="x2" values="940;878;940;1002;940" dur="4.2s" begin="-3.84s" repeatCount="indefinite" />
+      </line>
+      <circle cy="326" r="3.8" fill="#DC2626">
+        <animate attributeName="cx" values="940;1002;940;878;940" dur="4.2s" begin="-3.84s" repeatCount="indefinite" />
+      </circle>
+      <circle cy="326" r="3" fill="#EAE8E3">
+        <animate attributeName="cx" values="940;878;940;1002;940" dur="4.2s" begin="-3.84s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <line x1="64" y1="62" x2="660" y2="62" stroke="#7F1D1D" stroke-opacity="0.6" stroke-width="1" />
+    <line x1="64" y1="316" x2="660" y2="316" stroke="#EAE8E3" stroke-opacity="0.12" stroke-width="1" />
+
+    <text class="a1" x="64" y="48" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" fill="#EF4444" letter-spacing="0.08em">kanashi13 · XIII</text>
+    <text class="a1" x="660" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" fill="#94A3B8">2 × 13 bp · 5' → 3'</text>
+
+    <text class="a2" x="64" y="156" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700" fill="#EAE8E3" letter-spacing="0.04em">SAMAN</text>
+    <g class="a2" transform="translate(556, 94)">
+      <rect width="104" height="72" rx="12" fill="#2A0A0E" fill-opacity="0.55" stroke="#DC2626" stroke-opacity="0.7" stroke-width="1.3" />
+      <text x="52" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#F87171" letter-spacing="0.08em">XIII</text>
+      <text x="52" y="61" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">13</text>
+    </g>
+
+    <rect class="rule" x="64" y="186" width="596" height="2" fill="url(#scarletRule)" />
+
+    <text class="a3" x="64" y="232" font-family="ui-sans-serif, system-ui, sans-serif" font-size="21" font-weight="500" fill="#CBD5E1">Computational Genomics · Systems · Single-Cell Biology</text>
+    <text class="a3" x="64" y="274" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13.5" fill="#94A3B8">Rust  ·  Python  ·  R  ·  TypeScript  ·  NumPy  ·  SciPy  ·  scRNA-seq</text>
+    <text class="a3" x="64" y="346" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" fill="#64748B">github.com/kanashi13   ·   kanashi13.github.io/kanashi13</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="18" fill="none" stroke="#7F1D1D" stroke-opacity="0.45" stroke-width="1" />
+</svg>
