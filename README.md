@@ -28,10 +28,27 @@
 
 ### Live GitHub Telemetry
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kanashi13&show_icons=true&hide_border=true&bg_color=050507&title_color=EF4444&icon_color=DC2626&text_color=CBD5E1" alt="kanashi13 GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanashi13&layout=compact&hide_border=true&bg_color=050507&title_color=EF4444&text_color=CBD5E1" alt="kanashi13 top languages" />
-</p>
+
+<div align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=kanashi13&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kanashi13&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="75%" src="https://streak-stats.demolab.com/?user=kanashi13&theme=radical&hide_border=true" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kanashi13&theme=radical&hide_border=true&area=true" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-svg.vercel.app/api/profile?username=kanashi13&theme=radical&no-frame=true&no-bg=false&margin-w=10&row=1&column=7" />
+</div>
 
 <p align="center">
   <img src="./assets/divider-silk.svg" width="100%" alt="" />
