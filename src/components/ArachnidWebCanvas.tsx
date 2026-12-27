@@ -81,6 +81,25 @@ export function ArachnidWebCanvas() {
       });
     });
     ro.observe(container);
+      dpr = nextDpr;
+      lastPixelW = pixelW;
+      lastPixelH = pixelH;
+      canvas.width = pixelW;
+      canvas.height = pixelH;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+
+    resize();
+    const ro = new ResizeObserver(() => {
+      if (resizeRafId) {
+        cancelAnimationFrame(resizeRafId);
+      }
+      resizeRafId = requestAnimationFrame(() => {
+        resizeRafId = 0;
+        resize();
+      });
+    });
+    ro.observe(container);
 
     const renderFrame = (time: number) => {
       const s = stateRef.current;
