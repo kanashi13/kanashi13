@@ -81,25 +81,6 @@ export function ArachnidWebCanvas() {
       });
     });
     ro.observe(container);
-      dpr = nextDpr;
-      lastPixelW = pixelW;
-      lastPixelH = pixelH;
-      canvas.width = pixelW;
-      canvas.height = pixelH;
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    };
-
-    resize();
-    const ro = new ResizeObserver(() => {
-      if (resizeRafId) {
-        cancelAnimationFrame(resizeRafId);
-      }
-      resizeRafId = requestAnimationFrame(() => {
-        resizeRafId = 0;
-        resize();
-      });
-    });
-    ro.observe(container);
 
     const renderFrame = (time: number) => {
       const s = stateRef.current;
@@ -286,13 +267,12 @@ export function ArachnidWebCanvas() {
             ctx.fillStyle = `rgba(220, 38, 38, ${(dA * 0.28).toFixed(2)})`;
             ctx.fill();
 
-           return () => {
-      cancelAnimationFrame(rafId);
-      if (resizeRafId) {
-        cancelAnimationFrame(resizeRafId);
-      }
-      ro.disconnect();
-    };
+            ctx.beginPath();
+            ctx.arc(a.x, a.y, r, 0, Math.PI * 2);
+            ctx.fillStyle = dA > 0.55 ? '#F87171' : '#DC2626';
+            ctx.globalAlpha = 0.45 + dA * 0.55;
+            ctx.fill();
+            ctx.globalAlpha = 1;
           },
         });
 
